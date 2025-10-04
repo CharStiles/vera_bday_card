@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Veripedia</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="wikipedia-container">
+        <!-- Wikipedia Header -->
+        <header class="wikipedia-header">
+            <div class="header-content">
+                <div class="logo">
+                    <a href="/" class="logo-link">
+                        <img src="Wikipedia-Logo.png" alt="Wikipedia" class="logo-img">
+                    </a>
+                </div>
+           
+            </div>
+        </header>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <div class="content-wrapper">
+                <!-- Article Content -->
+                <article class="article-content" id="articleContent">
+                    <div class="loading" id="loading">
+                        <div class="spinner"></div>
+                        <p>Loading...</p>
+                    </div>
+                </article>
+
+                <!-- Wikipedia Sidebar -->
+                <aside class="wikipedia-sidebar" id="wikipediaSidebar">
+                    <div class="sidebar-content">
+                        <h3>Vera van de Seyp</h3>
+                        <div class="sidebar-image">
+                            <img src="veravdseyp.png" alt="Vera van de Seyp" style="width: 200px; height: 200px; object-fit: cover;">
+                        </div>
+                        <div class="sidebar-info">
+                            <p><strong>Born:</strong> Netherlands</p>
+                            <p><strong>Occupation:</strong> Computational Designer, Educator</p>
+                            <p><strong>Known for:</strong> Generative Design, Computational Typography</p>
+                            <p><strong>Education:</strong> MIT Media Lab</p>
+                        </div>
+                    </div>
+                </aside>
+
+                <!-- Gift Button (hidden on Vera's page) -->
+                <div class="gift-button-container" id="giftButtonContainer" style="display: none;">
+                    <button id="giftButton" class="gift-button">
+                        Give this to Vera as a gift
+                    </button>
+                </div>
+            </div>
+        </main>
+
+        <!-- Navigation -->
+        <nav class="navigation">
+            <div class="nav-links">
+                <a href="/" class="nav-link">Vera van de Seyp</a>
+                <span class="nav-separator">|</span>
+                <a href="#" class="nav-link" onclick="searchArticle('Netherlands')">Netherlands</a>
+                <span class="nav-separator">|</span>
+                <a href="#" class="nav-link" onclick="searchArticle('MIT Media Lab')">MIT Media Lab</a>
+                <span class="nav-separator">|</span>
+                <a href="#" class="nav-link" onclick="searchArticle('Generative design')">Generative Design</a>
+                <span class="nav-separator">|</span>
+                <a href="#" class="nav-link" onclick="searchArticle('Typography')">Typography</a>
+                <span class="nav-separator">|</span>
+                <a href="#" class="nav-link" onclick="searchArticle('Artificial intelligence')">AI</a>
+                <span class="nav-separator">|</span>
+                <a href="#" class="nav-link" onclick="searchArticle('WIRED')">WIRED</a>
+            </div>
+        </nav>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
